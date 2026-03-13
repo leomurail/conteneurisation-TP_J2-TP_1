@@ -1,10 +1,22 @@
 # TP 1 : Déploiement d'un microservice avec Docker
 
-## Fichiers du projet
+## Prérequis
 
-- `app.py` : Le code source principal du microservice (Flask). Il expose une route `/` retournant un JSON.
-- `requirements.txt` : La liste des dépendances Python (ici, uniquement Flask).
-- `Dockerfile` : Les instructions permettant de construire l'image Docker contenant l'environnement Python 3.9 et le code source de l'application.
+- Docker
+- make
+
+## Architecture du projet 
+
+```bash
+.
+├── app.py : microservice flask
+├── Dockerfile : instructions pour construire l'image docker
+├── install.sh : script d'installation
+├── instructions.pdf : instructions du TP
+├── Makefile : makefile pour automatiser les tâches
+├── README.md : ce fichier
+└── requirements.txt : dépendances python
+```
 
 ## Instructions pour tester
 
